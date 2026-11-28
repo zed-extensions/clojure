@@ -18,6 +18,11 @@
 
 (comment) @comment
 
+;; S-expression (discard) comments: #_(form) discards the following form.
+;; Capture the whole node so it reads visually like a regular comment,
+;; including the discarded form's contents.
+(dis_expr) @comment
+
 ;; Treat quasiquotation as operators for the purpose of highlighting.
 
 [
