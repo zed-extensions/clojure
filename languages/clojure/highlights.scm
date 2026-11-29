@@ -14,10 +14,6 @@
 
 (kwd_lit) @constant
 
-;; Comments
-
-(comment) @comment
-
 ;; Treat quasiquotation as operators for the purpose of highlighting.
 
 [
@@ -39,3 +35,14 @@
   (#match? @keyword
     "^(do|if|let|var|fn|fn*|loop*|recur|throw|try|catch|finally|set!|new|quote|->|->>)$"
     ))
+
+;; Comments must be highlighted after the rules above. Both #_ and
+;; (comment ...) contain regular forms, so this lets the enclosing comment
+;; capture take precedence over captures produced for their contents.
+(comment) @comment
+(dis_expr) @comment
+
+(list_lit
+  .
+  (sym_lit) @_head
+  (#eq? @_head "comment")) @comment
