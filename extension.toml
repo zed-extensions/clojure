@@ -11,5 +11,5 @@ name = "clojure-lsp"
 language = "Clojure"
 
 [grammars.clojure]
-repository = "https://github.com/prcastro/tree-sitter-clojure"
-commit = "38b4f8d264248b2fd09575fbce66f7c22e8929d5"
+repository = "https://github.com/clj-commons/tree-sitter-clojure"
+commit = "56a4c9de7940d18bad086cce0815544e0ac2b7f6"
